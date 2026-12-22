@@ -96,3 +96,7 @@ results/pairs.csv     every pair, every measure
 results/summary.md    the tables above, generated
 figures/              heatmap, ANI comparison, sketch error, tree
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The genomes are not part of this repository; the script downloads them from NCBI RefSeq.
